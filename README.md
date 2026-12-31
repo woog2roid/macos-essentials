@@ -1,20 +1,30 @@
 # macOS Essentials
 
-## Window management
+## Table of Contents
+
+1. [Window Management](#window-management)
+2. [Display Controls](#display-controls)
+3. [Custom](#custom)
+   - [Desktop Shortcuts](#desktop-shortcuts)
+     - [Setup for a new Mac](#setup-for-a-new-mac)
+
+## Window Management
 
 | App | What it does | Official download |
 | --- | --- | --- |
 | Rectangle | Snap windows to screen edges or resize them with keyboard shortcuts. | [Download Rectangle](https://rectangleapp.com/) |
 | AltTab | Preview and switch between individual windows, including windows of the same app. | [Download AltTab](https://alt-tab.app/) |
 
-## Display controls
+## Display Controls
 
 | App | What it does | Official download |
 | --- | --- | --- |
 | MonitorControl | Adjust brightness and volume on supported external monitors. | [GitHub Releases](https://github.com/MonitorControl/MonitorControl/releases) · Choose the latest `.dmg` file. |
 | QuickShade | Dim the screen from the menu bar. | [Mac App Store](https://apps.apple.com/kr/app/quickshade/id931571202) |
 
-## Desktop shortcuts
+## Custom
+
+### Desktop Shortcuts
 
 On a new Mac, use macOS Mission Control to jump directly to five numbered desktops. No extra app is required.
 
@@ -26,7 +36,7 @@ On a new Mac, use macOS Mission Control to jump directly to five numbered deskto
 | <kbd>Control</kbd> + <kbd>4</kbd> | Switch to Desktop 4 |
 | <kbd>Control</kbd> + <kbd>5</kbd> | Switch to Desktop 5 |
 
-### Setup for a new Mac
+#### Setup for a new Mac
 
 1. **Create the desktops first.** On the MacBook display, press **Control + ↑** to open Mission Control. Move the pointer to the top edge and click **+** until Desktop 1 through Desktop 5 exist. On a fresh Mac with one desktop, click four times. Skip any desktops that already exist. Full-screen apps and Split View spaces do not count. Leave extra desktops intact.
 2. **Enable the shortcuts.** Open **System Settings → Keyboard → Keyboard Shortcuts → Mission Control**. Expand the **Mission Control** group if collapsed. Check all five “Switch to Desktop” entries in the table. If a key combination differs, double-click the shortcut and press the matching **Control + number** using the top row. Click **Done**.
